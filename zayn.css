@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+#header {
+    background: #333;
+    color: #fff;
+    padding: 10px 0;
+}
+
+#navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo a {
+    color: #fff;
+    font-size: 1.5em;
+    text-decoration: none;
+}
+
+.navmenu ul {
+    list-style: none;
+    display: flex;
+}
+
+.navmenu ul li {
+    margin-left: 20px;
+}
+
+.navmenu ul li a {
+    color: #fff;
+    text-decoration: none;
+    padding: 5px 10px;
+}
+
+.navmenu ul li a:hover {
+    background: #575757;
+    border-radius: 5px;
+}
+
+.in a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 10px;
+    padding: 5px 10px;
+}
+
+.in a:hover {
+    background: #575757;
+    border-radius: 5px;
+}
+
+/* Section Styles */
+.siaga, .penggalang, .penegak, .pandega, .pembina {
+    padding: 20px;
+    border-bottom: 1px solid #ccc;
+}
+
+.siaga .seragam, .siaga .materi, .siaga .skk, .siaga .sku {
+    margin-bottom: 10px;
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    margin: 20px 0;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background: #333;
+    color: #fff;
+}
+
+h2 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 1.5em;
+    color: #333;
+}
